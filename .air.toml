@@ -1,0 +1,8 @@
+[build]
+# Ubah path ke main.go yang baru
+cmd = "go build -o ./tmp/app.exe ./cmd/app/main.go"
+bin = "./tmp/app.exe"
+
+include_dir = ["cmd", "internal", "config"] # Tambahkan folder baru
+include_ext = ["go", "toml", "env"] # Awasi file .env juga
+exclude_dir = ["tmp"]
